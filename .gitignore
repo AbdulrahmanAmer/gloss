@@ -1,0 +1,7 @@
+/target
+/target-core
+/spikes/*/target
+*.pdb
+/proof/tmp
+.claude/worktrees/
+/assets/voice/model.q8.gguf

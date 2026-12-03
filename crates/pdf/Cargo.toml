@@ -1,0 +1,12 @@
+[package]
+name = "gloss-pdf"
+version = "0.1.0"
+edition = "2024"
+description = "Gloss helper: Markdown file to PDF through Typst. A separate program so the reader stays small and fast."
+
+[dependencies]
+gloss-core = { path = "../core" }
+typst = "=0.15.1"
+typst-pdf = "=0.15.1"
+typst-layout = "=0.15.1"
+typst-kit = { version = "=0.15.1", features = ["scan-fonts"] }

@@ -1,0 +1,8 @@
+# Text files are LF in the repository and in every clone, whatever Git is set to on the machine.
+# Why: the voice files are checked by SHA-256 (tools/get-voice.ps1) and the tests read the fixtures byte for byte.
+# Git for Windows otherwise writes CRLF on a clone, and the human voice is then refused.
+* text=auto eol=lf
+*.png binary
+*.ico binary
+*.safetensors binary
+*.gguf binary
